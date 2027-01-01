@@ -26,5 +26,11 @@ string|ruler|UmVnbGEgYXByb3hpbWFkYQ==
 string|save_location|R3VhcmRhciB1YmljYWNpw7Nu
 string|search_city|QnVzY2FyIGNpdWRhZGVz
 string|shift_type|VGlwbyBkZSB0dXJubw==
+string|update_checking|QnVzY2FuZG8gYWN0dWFsaXphY2lvbmVz4oCm
+string|update_current|QXBsaWNhY2nDs24gYWN0dWFsaXphZGE=
+string|update_downloading|RGVzY2FyZ2FuZG8gdW5hIG51ZXZhIHZlcnNpw7Nu4oCm
+string|update_failed|Tm8gc2UgcHVkbyBhY3R1YWxpemFy
+string|update_ready|QWN0dWFsaXphY2nDs24gbGlzdGE=
+string|update_restart|UmVpbmljaWFy
 string|utc_offset|RGlmZXJlbmNpYSBjb24gVVRD
 string|web_platform|V2Vi
